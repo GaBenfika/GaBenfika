@@ -10,11 +10,11 @@ Desenvolvedor **backend / full stack pleno** com mais de 4 anos de experiência 
 - Fluxo de desenvolvimento com **agentes de IA** (skills no Claude Code) para especificação, desenvolvimento, testes e revisão
 
 ## Stack
-**Backend:** PHP · Laravel · Symfony · Python · Django
-**Frontend:** JavaScript · jQuery · HTML · CSS · Blade
-**Dados:** MySQL · PostgreSQL · MongoDB
-**Ferramentas:** Git · Docker · Postman · Jira · Linux
-**Mobile:** Flutter (Dart)
+- **Backend:** PHP · Laravel · Symfony · Python · Django
+- **Frontend:** JavaScript · jQuery · HTML · CSS · Blade
+- **Dados:** MySQL · PostgreSQL · MongoDB
+- **Ferramentas:** Git · Docker · Postman · Jira · Linux
+- **Mobile:** Flutter (Dart)
 
 ## Projetos em destaque
 - **[rateio-despesas](https://github.com/GaBenfika/rateio-despesas)**: rateio de despesas entre unidades com conversão USD→BRL, fila com retry, importação CSV, API com Sanctum, testes e Docker.
