@@ -11,11 +11,11 @@ Desenvolvedor **backend / full stack pleno** com mais de 4 anos de experiência 
 
 ## Stack
 - **Backend:** PHP · Laravel · Symfony · Node.js · Python · Django
-- **Frontend:** JavaScript · jQuery · HTML · CSS · Blade
+- **Frontend:** JavaScript · jQuery · HTML · CSS · Blade · Angular · Tailwind CSS
 - **Dados:** MySQL · PostgreSQL · MongoDB
 - **Ferramentas:** Git · Docker · Postman · Jira · Linux
 - **Mobile:** Flutter (Dart)
-- **Cloud:** AWS
+- **Cloud / Infra:** AWS · Terraform
 - **IA:** Claude Code · MCP (Model Context Protocol) · agentes de IA
 
 ## Projetos em destaque
